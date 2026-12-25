@@ -136,3 +136,5 @@ canvas.flat.turn.dragging { cursor: grabbing; }
 @media (max-width: 1740px) { .radio { --face: 108px; } .mic { height: 28px; padding: 0 5px; } .bubble { font-size: 24px; line-height: 23px; } }
 @media (max-width: 560px) { .radio { --face: 100px; } .kit.sky { grid-template-columns: repeat(var(--n), 36px); } }
 @keyframes switch-in { from { opacity: 0; } }
+
+.cyber { --mark: #103646; --rim: #4ef4f466; --lit: #a5fcff; }
